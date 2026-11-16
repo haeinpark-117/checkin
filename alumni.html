@@ -17,16 +17,16 @@
   .os { font-family: 'Oswald', 'Arial Narrow', sans-serif; }
   a { color: inherit; }
 
-  .hero { position: relative; height: 320px; overflow: hidden; background: var(--blue-50); }
-  .hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%; }
-  .hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 240px; background: linear-gradient(rgba(255,255,255,0), rgba(255,255,255,.88) 42%, #FFFFFF 70%); }
-  .hero .tx { position: absolute; left: 24px; right: 24px; bottom: 18px; z-index: 1; display: flex; flex-direction: column; gap: 8px; }
-  .hero h1 { margin: 0; font-family: 'Oswald', sans-serif; font-weight: 700; font-size: 40px; line-height: 1; letter-spacing: .01em; }
+  .hero { padding: 26px 24px 0; }
+  .hero .top { display: flex; justify-content: space-between; font-family: 'Oswald', sans-serif; font-weight: 700; font-size: 12px; letter-spacing: .18em; }
+  .hero .top b { color: var(--blue); font-weight: 700; }
+  .hero h1 { white-space: nowrap; margin: 14px 0 0; font-family: 'Oswald', sans-serif; font-weight: 700; font-size: clamp(52px, 16vw, 76px); line-height: .92; letter-spacing: -.005em; }
   .hero h1 b { color: var(--blue); font-weight: 700; }
-  .hero p { margin: 0; font-size: 15px; font-weight: 700; }
-  .hero p b { color: var(--blue); }
+  .hero .win { position: relative; margin-top: 18px; border: 3px solid var(--ink); height: 200px; overflow: hidden; display: block; }
+  .hero .win img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 45%; }
+  .hero .win span { position: absolute; left: 0; bottom: 0; background: var(--ink); color: #FFFFFF; font-size: 13px; font-weight: 900; padding: 8px 12px; }
 
-  main, .done { padding: 6px 24px 56px; }
+  main, .done { padding: 18px 24px 56px; }
   .lead { margin: 4px 0 16px; font-size: 15px; line-height: 1.7; color: #333; }
   .maplink { display: flex; justify-content: space-between; align-items: center; background: var(--blue); color: #FFFFFF; padding: 15px 16px; font-weight: 900; font-size: 15px; text-decoration: none; }
   .prog { position: sticky; top: 0; z-index: 5; height: 4px; background: var(--blue-100); margin: 18px -24px 0; }
@@ -79,11 +79,9 @@
 <body>
 <div class="wrap">
   <header class="hero">
-    <img src="alumni_map_thumb.jpg" alt="">
-    <div class="tx">
-      <h1>RE:CONNECT <b>AELTS</b></h1>
-      <p>다시 잇는 <b>응통</b>, 지금 우린 어디에?</p>
-    </div>
+    <div class="top"><span>AELTS ALUMNI MAP</span><b>2026</b></div>
+    <h1>RE:CONNECT<br><b>AELTS</b></h1>
+    <a class="win" href="https://haeinpark-117.github.io/alumni/" target="_blank" rel="noopener" aria-label="응통맵 보기"><img src="alumni_map_thumb.jpg" alt="응통맵 미리보기"><span>다시 잇는 응통, 지금 우린 어디에?</span></a>
   </header>
 
   <main id="form">
@@ -131,6 +129,13 @@
     <button type="button" class="edit" id="edit">내용 수정하기</button>
   </section>
 </div>
+<script>
+(function () {
+  var h = document.querySelector('.hero h1');
+  function fit() { h.style.fontSize = ''; var w = h.parentNode.clientWidth - 48, fs = parseFloat(getComputedStyle(h).fontSize); while (h.scrollWidth > w && fs > 30) { fs -= 1; h.style.fontSize = fs + 'px'; } }
+  fit(); window.addEventListener('resize', fit); if (document.fonts) document.fonts.ready.then(fit);
+})();
+</script>
 <script>
 (function () {
   var bar = document.getElementById('progbar'), form = document.getElementById('form');
