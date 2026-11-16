@@ -33,6 +33,10 @@
   main { padding: 26px 20px 60px; display: flex; flex-direction: column; gap: 32px; }
   .intro .rule { height: 2px; background: var(--ink); }
   .intro h1 { margin: 16px 0 0; font-size: clamp(28px, 6vw, 40px); font-weight: 900; line-height: 1.1; }
+  .mapcard { display: block; margin-top: 18px; border: 2px solid var(--ink); background: #fff; color: #fff; text-decoration: none; overflow: hidden; }
+  .mapcard img { display: block; width: 100%; height: 160px; object-fit: cover; object-position: center 45%; }
+  .mapcard .cap { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 16px; background: #2335F2; font-size: 16px; font-weight: 900; }
+  .mapcard .cap .en { font-weight: 800; white-space: nowrap; }
   .maplink { display: flex; justify-content: space-between; align-items: center; margin-top: 16px; padding: 14px 16px; border: 2px solid var(--ink); background: #fff; color: var(--ink); text-decoration: none; font-size: 15px; font-weight: 700; }
   .maplink .en { font-size: 15px; font-weight: 800; }
   .intro p { margin: 10px 0 0; font-size: 15px; font-weight: 700; line-height: 1.6; color: #333; }
@@ -99,7 +103,7 @@
       <div class="rule"></div>
       <h1 class="en chs">RE:CONNECT AELTS</h1>
       <p>지금의 이야기를 들려주세요.</p>
-      <a class="maplink" href="https://haeinpark-117.github.io/alumni/" target="_blank" rel="noopener"><span>지금까지 모인 응통맵 보기</span><span class="en">MAP →</span></a>
+      <a class="mapcard" href="https://haeinpark-117.github.io/alumni/" target="_blank" rel="noopener"><img src="alumni_map_thumb.jpg" alt="응통맵 미리보기"><span class="cap"><span>동문들이 지금 일하는 곳, 응통맵 보기</span><span class="en">→</span></span></a>
     </div>
 
     <section class="sec">
@@ -141,7 +145,7 @@
     <div class="rule"></div>
     <h2 class="en">THANK<br>YOU</h2>
     <p>근황을 나눠 주셔서 감사합니다. 진로와 미래를 고민하는 후배들에게 동문님의 이야기는 앞으로 나아갈 길을 비춰 주는 소중한 이정표가 됩니다. 응통맵을 시작으로 동문과 재학생이 꾸준히 소통하고 연결될 수 있는 자리를 이어 갈 예정이니, 앞으로도 후배들에게 따뜻한 관심과 아낌없는 조언 부탁드립니다.</p>
-    <a class="maplink" href="https://haeinpark-117.github.io/alumni/" target="_blank" rel="noopener" style="margin:0 0 18px"><span>응통맵 보러 가기</span><span class="en">MAP →</span></a>
+    <a class="mapcard" href="https://haeinpark-117.github.io/alumni/" target="_blank" rel="noopener" style="margin:0 0 18px"><img src="alumni_map_thumb.jpg" alt="응통맵 미리보기"><span class="cap"><span>응통맵 보러 가기</span><span class="en">→</span></span></a>
     <strong style="font-size:14px">경희대학교 응용영어통번역학과</strong>
     <button type="button" class="edit" id="edit">내용 수정하기</button>
   </section>
