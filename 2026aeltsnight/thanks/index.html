@@ -120,7 +120,7 @@ p{font-size:15px;line-height:1.8}
 </div>
 </div>
 <script>
-var FORM=null; /* 구글 폼 연결 예정 */
+var FORM={action:"https://docs.google.com/forms/d/e/1FAIpQLSdSvGDj7i8O5dDX8GKsPNXZrwhxYVF_I5QFpNp_bOn40vUYPw/formResponse",entries:{"성함":"entry.410568803","학번":"entry.234510277","후기":"entry.1662548645","후배들에게":"entry.64603511","교류 아이디어":"entry.696144296","이메일":"entry.645478029","경로":"entry.1705051539"}};
 var P=new URLSearchParams(location.search),el=function(i){return document.getElementById(i)};
 var personal=!!P.get('n'); if(personal)el('name').value=P.get('n'); else el('hakF').hidden=false;
 el('pw').addEventListener('click',function(){var t='aeltskhu',ok=function(){el('pwc').textContent='복사됨';setTimeout(function(){el('pwc').textContent='복사'},1500)};if(navigator.clipboard)navigator.clipboard.writeText(t).then(ok,ok);else ok();});
