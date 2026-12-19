@@ -87,6 +87,25 @@
   .tile .go{display:flex;justify-content:space-between;align-items:center;padding:13px 14px;font-weight:900;font-size:14px;text-decoration:none}
   .tile .go.k{background:#FEE500;color:#191919}
   .tile .pwc{background:#fff;color:var(--ink);cursor:pointer;font-weight:700}
+/* CARDS: soft blocks */
+:root{--blue-50:#EEF0FF;--blue-100:#DDE0FF}
+body{background:#EEF0FF}
+.hero{background:#fff;margin:16px 16px 0;border-radius:24px;padding:20px 18px 18px}
+
+.hero .win{border:none;border-radius:20px}
+main{padding:14px 16px 48px}
+.lead{padding:0 6px}
+.maplink{border-radius:999px;padding:15px 22px}
+.prog{margin:16px -16px 0}
+.sec{background:#fff;border-radius:20px;padding:22px 18px 24px;margin-top:14px}
+.fld{border-bottom:none;background:#F4F5FB;border-radius:10px;padding:12px 12px}
+.fld:focus{box-shadow:0 0 0 2px var(--blue)}
+.opt{border-radius:14px}
+.send{border-radius:999px;background:var(--blue)}
+.xblue{margin:0 16px 40px;border-radius:24px}
+.tile{border-radius:16px}.tile .go{border-radius:999px}.tile .pwc{border-radius:999px}.tile .pwc small{font-size:10px}
+.done{background:#fff;border-radius:24px;margin:14px 16px 14px;padding:26px 20px 28px}
+.edit{border-radius:999px;padding:10px 18px}
 </style>
 </head>
 <body>
@@ -145,7 +164,7 @@
 <script>
 (function () {
   var h = document.querySelector('.hero h1');
-  function fit() { h.style.fontSize = ''; var w = h.parentNode.clientWidth - 48, fs = parseFloat(getComputedStyle(h).fontSize); while (h.scrollWidth > w && fs > 30) { fs -= 1; h.style.fontSize = fs + 'px'; } }
+  function fit() { h.style.fontSize = ''; var w = h.parentNode.clientWidth - 36, fs = parseFloat(getComputedStyle(h).fontSize); while (h.scrollWidth > w && fs > 30) { fs -= 1; h.style.fontSize = fs + 'px'; } }
   fit(); window.addEventListener('resize', fit); if (document.fonts) document.fonts.ready.then(fit);
 })();
 </script>
