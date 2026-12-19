@@ -74,6 +74,19 @@
   .done p { margin: 0; font-size: 15px; line-height: 1.8; }
   .done .sign { font-size: 14px; font-weight: 700; }
   .edit { align-self: flex-start; font-family: inherit; font-size: 13px; padding: 10px 14px; min-height: 44px; border: 2px solid var(--ink); background: transparent; color: var(--ink); cursor: pointer; }
+  .xblue{background:var(--blue);color:#fff;margin:44px 0 0;padding:34px 24px 40px;display:flex;flex-direction:column;gap:14px}
+  .xblue .h{font-family:'Oswald',sans-serif;font-weight:700;font-size:40px;line-height:.95}
+  .xblue .s{font-size:14px;line-height:1.7;opacity:.9;margin:0}
+  .tile{background:#fff;color:var(--ink);padding:18px 16px;display:flex;flex-direction:column;gap:10px}
+  .tile .n{font-family:'Oswald',sans-serif;font-size:12px;font-weight:700;letter-spacing:.16em;color:var(--blue)}
+  .tile .t{font-size:17px;font-weight:900}
+  .tile p{font-size:13.5px;line-height:1.7;color:#444;margin:0}
+  .tile .row{display:flex;gap:8px}
+  .tile .pwc{flex:1;display:flex;align-items:center;justify-content:space-between;border:2px dashed var(--blue-100);padding:0 12px;font-family:'Oswald',sans-serif;font-size:17px;letter-spacing:.06em}
+  .tile .pwc small{font-family:'Noto Sans KR',sans-serif;font-size:11px;letter-spacing:0;color:var(--muted)}
+  .tile .go{display:flex;justify-content:space-between;align-items:center;padding:13px 14px;font-weight:900;font-size:14px;text-decoration:none}
+  .tile .go.k{background:#FEE500;color:#191919}.tile .go.d{background:var(--ink);color:#fff}
+  .tile .pwc{background:#fff;color:var(--ink);cursor:pointer;font-weight:700}
 </style>
 </head>
 <body>
@@ -123,6 +136,11 @@
     <a class="maplink" href="https://haeinpark-117.github.io/alumni/" target="_blank" rel="noopener"><span>응통맵 보러 가기</span><span>→</span></a>
     <span class="sign">경희대학교 응용영어통번역학과</span>
     <button type="button" class="edit" id="edit">내용 수정하기</button>
+  </section>
+
+  <section class="xblue"><span class="h">STAY<br>CONNECTED</span><p class="s">응통맵 외에도 동문과 학과가 이어지는 두 가지 방법이 있습니다.</p>
+    <div class="tile"><span class="n">01 · OPEN CHAT</span><span class="t">응통과 Re:Connect 오픈채팅방</span><p>동문 간의 교류와 재학생들을 위한 진로·취업 정보 공유를 위해 ‘응통과 Re:Connect’ 오픈채팅방을 운영하고 있습니다. 학과 행사와 동문 소식을 안내하며, 재학생들에게 공유하고 싶은 아르바이트·인턴십·취업 공고도 언제든 편하게 나누어 주세요. 프로필은 성함과 학번으로 설정해 주세요 (예: 김경희 (19)).</p><div class="row"><button type="button" class="pwc" id="pwc" aria-label="입장 비밀번호 복사"><small id="pwcs">비밀번호 · 탭하여 복사</small>aeltskhu</button><a class="go k" href="https://open.kakao.com/o/gzE61SYi" target="_blank" rel="noopener">입장 →</a></div></div>
+    <div class="tile"><span class="n">02 · GIVING</span><span class="t">학과 발전을 위한 후원</span><p>보내 주신 후원은 학과 발전기금으로 적립하여 학생 지원과 다양한 교육·비교과 활동에 사용합니다. 정기후원과 일시후원 모두 참여하실 수 있습니다.</p><a class="go d" href="http://www.ihappynanum.com/Nanum/B/W5WINISKR5" target="_blank" rel="noopener"><span>후원 참여하기</span><span>→</span></a></div>
   </section>
 </div>
 <script>
@@ -182,6 +200,9 @@
 
   $('edit').addEventListener('click', function () { $('done').classList.remove('on'); $('form').style.display = ''; window.scrollTo(0, 0); });
 })();
+</script>
+<script>
+(function(){var b=document.getElementById('pwc'),t=document.getElementById('pwcs');b.addEventListener('click',function(){var done=function(){t.textContent='복사되었습니다';setTimeout(function(){t.textContent='비밀번호 · 탭하여 복사';},1600);};if(navigator.clipboard){navigator.clipboard.writeText('aeltskhu').then(done,done);}else{done();}});})();
 </script>
 </body>
 </html>
